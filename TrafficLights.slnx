@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TrafficLights/TrafficLights.vcxproj" Id="db0cac92-e076-47f1-bad5-b294e7c20803" />
+</Solution>
